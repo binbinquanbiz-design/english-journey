@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>English Journey | AI English Academy</title>
+
+    <script>
+        window.location.replace(
+            "https://script.google.com/macros/s/AKfycbyCxauTu2fSQmItqZGM86gFM7q5mJerPpZh2FRwpLY0tI9HyBt5XYX7BGVxj0iMH-EE/exec"
+        );
+    </script>
+</head>
+
+<body>
+    <p>Opening English Journey...</p>
+</body>
+</html>
