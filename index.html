@@ -50,6 +50,14 @@
             .fallback { background: #272A27; color: #EFEFEA; border-color: #444840; }
         }
     </style>
+    <script>
+        // iOS and Android: use a top-level navigation for private Google login.
+        // Keep desktop embedding; never make the personal database public.
+        const appUrl = "https://script.google.com/macros/s/AKfycbyCxauTu2fSQmItqZGM86gFM7q5mJerPpZh2FRwpLY0tI9HyBt5XYX7BGVxj0iMH-EE/exec";
+        const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+            || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        if (mobile) window.location.replace(appUrl);
+    </script>
 </head>
 <body>
     <!-- Full-screen app: no duplicated header or redirect. -->
