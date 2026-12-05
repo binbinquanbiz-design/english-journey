@@ -1,37 +1,104 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>English Journey | AI English Academy</title>
-
-    <!-- Favicon -->
-    <link rel="icon"
-          type="image/png"
-          sizes="64x64"
-          href="./favicon.png">
-
-    <!-- Icon màn hình chính iPhone -->
-    <link rel="apple-touch-icon"
-          sizes="180x180"
-          href="./apple-touch-icon.png">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#F5F5F7">
-
-    <script>
-        window.location.replace(
-            "https://script.google.com/macros/s/AKfycbyCxauTu2fSQmItqZGM86gFM7q5mJerPpZh2FRwpLY0tI9HyBt5XYX7BGVxj0iMH-EE/exec"
-        );
-    </script>
-
+    <title>English Journey | AI English Academy</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        html, body {
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            background: #F5F5F7;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden;
+        }
+        .toolbar {
+            flex: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            padding: calc(6px + env(safe-area-inset-top, 0px)) 14px 6px;
+            min-height: 40px;
+            background: #F5F5F7;
+            border-bottom: 1px solid #E1E4EA;
+            color: #1D1D1F;
+            font-size: 12px;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            font-weight: 600;
+        }
+        .brand img {
+            width: 20px;
+            height: 20px;
+            border-radius: 5px;
+        }
+        a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 28px;
+            color: #0066CC;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        a:focus-visible {
+            outline: 2px solid #007AFF;
+            outline-offset: 3px;
+        }
+        iframe {
+            display: block;
+            flex: 1 1 0;
+            min-height: 0;
+            width: 100%;
+            border: 0;
+            background: #F5F5F7;
+        }
+        @media (prefers-color-scheme: dark) {
+            html, body, iframe { background: #17181C; }
+            .toolbar {
+                background: #202126;
+                color: #F5F5F7;
+                border-color: #36373D;
+            }
+            a { color: #71B5FF; }
+        }
+    </style>
 </head>
-
 <body>
-    <p>Opening English Journey...</p>
+    <header class="toolbar">
+        <div class="brand">
+            <img src="./favicon.png" alt="" width="20" height="20">
+            <span>English Journey</span>
+        </div>
+        <!-- Direct access if Google blocks embedded sign-in or microphone. -->
+        <a href="https://script.google.com/macros/s/AKfycbyCxauTu2fSQmItqZGM86gFM7q5mJerPpZh2FRwpLY0tI9HyBt5XYX7BGVxj0iMH-EE/exec"
+           target="_blank"
+           rel="noopener noreferrer"
+           title="Dùng nếu Google yêu cầu đăng nhập hoặc không cho phép nhúng">
+            Mở trực tiếp ↗
+        </a>
+    </header>
+    <iframe
+        src="https://script.google.com/macros/s/AKfycbyCxauTu2fSQmItqZGM86gFM7q5mJerPpZh2FRwpLY0tI9HyBt5XYX7BGVxj0iMH-EE/exec"
+        title="English Journey – Personal AI English Academy"
+        allow="autoplay; microphone; fullscreen; clipboard-write"
+        allowfullscreen>
+    </iframe>
 </body>
 </html>
